@@ -1,0 +1,101 @@
+# Define LFS and binary file attributes.
+# - Do not treat them as text.
+#
+# Note: File name patterns are treated case sensitive by git - regardless of the operating system!
+# -> for file names we typically want to define lower AND uppper characeters for the pattern!
+# .acd - Logix controller definition file
+*.[aA][cC][dD] filter=lfs diff=lfs merge=lfs -text
+# .bmp - Bitmap
+#*.[bB][mM][pP] filter=lfs diff=lfs merge=lfs -text
+# .gif - Graphics Interchange Format 
+#*.[gG][iI][fF] filter=lfs diff=lfs merge=lfs -text
+# .png - Portable Network Graphic
+#*.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
+# .jpg - Joint Photographic (Experts) Group
+#*.[jJ][pP][gG] filter=lfs diff=lfs merge=lfs -text
+# .jpeg - Joint Photographic Experts Group
+#*.[jJ][pP][eE][gG] filter=lfs diff=lfs merge=lfs -text
+# .ttf - True Type Font
+*.[tT][tT][fF] filter=lfs diff=lfs merge=lfs -text
+# .jar - Java archive
+*.[jJ][aA][rR] filter=lfs diff=lfs merge=lfs -text
+# .war - Web archive
+*.[wW][aA][rR] filter=lfs diff=lfs merge=lfs -text
+# .ear - Web EJB archive
+*.[eE][aA][rR] filter=lfs diff=lfs merge=lfs -text
+# .dll - Windows DLL
+*.[dD][lL][lL] filter=lfs diff=lfs merge=lfs -text
+# .a - Linux static library
+*.[aA] filter=lfs diff=lfs merge=lfs -text
+# .o - Linux object binary
+*.[oO] filter=lfs diff=lfs merge=lfs -text
+# .dsx - FTPC Datasweep Export or Exchange file
+*.[dD][sS][xX] filter=lfs diff=lfs merge=lfs -text
+# .MFX - FTPC MF MFX
+*.[mM][fF][xX] filter=lfs diff=lfs merge=lfs -text
+# .tar - Linux tape archive
+*.[tT][aA][rR] filter=lfs diff=lfs merge=lfs -text
+# .tar.gz - Linux tape archive GNU zip compressed
+*.[tT][aA][rR].[gG][zZ] filter=lfs diff=lfs merge=lfs -text
+# .gz - GNU zip file
+*.[gG][zZ] filter=lfs diff=lfs merge=lfs -text
+# .tgz - Linux tape archive GNU zip compressed
+*.[tT][gG][zZ] filter=lfs diff=lfs merge=lfs -text
+# .exe - Windows Executable
+*.[eE][xX][eE] filter=lfs diff=lfs merge=lfs -text
+# .doc - MS Word document - multiple formats
+*.[dD][oO][cC]* filter=lfs diff=lfs merge=lfs -text
+# .xls* - MS Excel document - multiple formats
+*.[xX][lL][sS]* filter=lfs diff=lfs merge=lfs -text
+# .ppt - MS Power Point - multiple formats
+*.[pP][pP][tT]* filter=lfs diff=lfs merge=lfs -text
+# .vsd - MS Visio drawing - multiple formats
+*.[vV][sS][dD]* filter=lfs diff=lfs merge=lfs -text
+# .pdf - Adobe Portable Document Format
+*.[pP][dD][fF] filter=lfs diff=lfs merge=lfs -text
+# .zip - ZIP compressed
+*.[zZ][iI][pP] filter=lfs diff=lfs merge=lfs -text
+# .7z - 7-ZIP compressed
+*.7[zZ] filter=lfs diff=lfs merge=lfs -text
+# .pdb - MS Program Database
+*.[pP][dD][bB] filter=lfs diff=lfs merge=lfs -text
+# .obj - MS copmpiled objeect
+*.[oO][bB][jJ] filter=lfs diff=lfs merge=lfs -text
+# .lib - MS Library
+*.[lL][iI][bB] filter=lfs diff=lfs merge=lfs -text
+# .exp - MS Library export
+*.[eE][xX][pP] filter=lfs diff=lfs merge=lfs -text
+# .oca - MS Accompanying file for a .ocx
+*.[oO][cC][aA] filter=lfs diff=lfs merge=lfs -text
+# .ocx - MS ActiveX object container
+*.[oO][cC][xX] filter=lfs diff=lfs merge=lfs -text
+# .ctx - Cherrytree document
+*.[cC][tT][xX] filter=lfs diff=lfs merge=lfs -text
+# FactoryTalk related extensions
+# .bak - FTDirectory
+*.[bB][aA][kK] filter=lfs diff=lfs merge=lfs -text
+# .CAC - FTView Cache
+*.[cC][aA][cC] filter=lfs diff=lfs merge=lfs -text
+# .cli - FTView CLI
+*.[cC][lL][iI] filter=lfs diff=lfs merge=lfs -text
+# .CRC - FTView CRC
+*.[cC][rR][cC] filter=lfs diff=lfs merge=lfs -text
+# .CTL - FTView CTL
+*.[cC][tT][lL] filter=lfs diff=lfs merge=lfs -text
+# .DAT - FTView DAT
+*.[dD][aA][tT] filter=lfs diff=lfs merge=lfs -text
+# .gfx - FTView gfx
+*.[gG][fF][xX] filter=lfs diff=lfs merge=lfs -text
+# .ggfx - FTView ggfx
+*.[gG][gG][fF][xX] filter=lfs diff=lfs merge=lfs -text
+# .IDX - FTView IDX
+*.[iI][dD][xX] filter=lfs diff=lfs merge=lfs -text
+# .ldf - FTView ldf
+*.[lL][dD][fF] filter=lfs diff=lfs merge=lfs -text
+# .mcr - FTView mcr
+*.[mM][cC][rR] filter=lfs diff=lfs merge=lfs -text
+# .MDF - FTView MDF
+*.[mM][dD][fF] filter=lfs diff=lfs merge=lfs -text
+# .RET - FTView RET
+*.[rR][eE][tT] filter=lfs diff=lfs merge=lfs -text
+*.jar filter=lfs diff=lfs merge=lfs -text

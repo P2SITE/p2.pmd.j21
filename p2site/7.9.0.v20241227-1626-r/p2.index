@@ -1,0 +1,4 @@
+#Fri Dec 27 16:37:11 UTC 2024
+artifact.repository.factory.order=artifacts.xml.xz,artifacts.xml,\!
+metadata.repository.factory.order=content.xml.xz,content.xml,\!
+version=1

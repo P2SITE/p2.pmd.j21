@@ -1,0 +1,32 @@
+Manifest-Version: 1.0
+Created-By: 21.0.4 (Eclipse Adoptium)
+
+Name: plugins/net.sourceforge.pmd.eclipse.plugin_7.6.0.v20240927-1030-r.
+ jar
+SHA-384-Digest: ti+siINZyByWNQD1GdSQFYVdXNtzYan9zQBUSwRu45v0hIruXH3eUvU2
+ fBpX5Rdj
+
+Name: p2.index
+SHA-384-Digest: vFSzIYoPk5BZ8bMLcFhN7z9blkq3uLy+G1OVmCFhbiO2BhLRXPlfrj6B
+ p0/T+cad
+
+Name: artifacts.jar
+SHA-384-Digest: zbd2dYX+ppejBWtj2iZSXoyrN8/LW1evvrsFF6nvI8f9gV/8WSds2ul/
+ lC7lgakO
+
+Name: content.xml.xz
+SHA-384-Digest: QaUOGEkPW3gjdtkJOXCYtqkmzD1kmHKTHvJci0HlHVa1cJOWw8qUXmt0
+ jH9Olc2/
+
+Name: features/net.sourceforge.pmd.eclipse_7.6.0.v20240927-1030-r.jar
+SHA-384-Digest: 4cpPNm11xzlbFGixBMRqxFiFikzF4jm7nGCCuZzMyDxFloNF+a9izFqk
+ O5XmJmfx
+
+Name: content.jar
+SHA-384-Digest: WYKky72q4vgLxjdcUpeAeOqRaESDba7AMU1V3oMalrcI1D3HDQC3KuUm
+ rhGUgZOP
+
+Name: artifacts.xml.xz
+SHA-384-Digest: vY5RPv+iDJfQef+bDNkHJZydrbU8WY+cfdZUMOtMxtSToBThtcUzNJvD
+ 9TL7ArNP
+
